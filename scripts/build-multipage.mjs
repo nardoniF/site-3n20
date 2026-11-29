@@ -20,26 +20,26 @@ const cases = [
     pt: {
       label: 'Produto · marca · e-commerce',
       title: 'Sensor Tattoo Fix',
-      short: 'Produto com patente, marca e canais de venda — loja própria e marketplaces.',
+      short: 'Marca e canais de venda — loja própria e marketplaces.',
       body: [
-        'Case de produto físico com operação completa: naming, identidade, domínio, site multilíngue e loja própria.',
+        'A 3N20 Soluções Tecnológicas desenvolve a tecnologia da lente usada no Sensor Tattoo Fix. O Sensor TattooFix é um produto com marca e loja próprias: a aplicação dessa tecnologia a smartwatches em pele tatuada.',
         'Checkout com Pix, cartão e pagamentos internacionais; frete com Correios/Jadlog e geração de etiquetas; presença em Mercado Livre, Shopee e Amazon.',
         'É o tipo de entrega que a 3n20 monta quando o escopo é e-commerce de ponta a ponta — não um site institucional com botão de compra.'
       ],
-      tags: ['Loja própria', 'Patente', 'ML · Shopee · Amazon', 'Multilíngue'],
+      tags: ['Loja própria', 'ML · Shopee · Amazon', 'Multilíngue'],
       url: 'https://www.sensortattoofix.com.br',
       cta: 'Ver loja no ar'
     },
     en: {
       label: 'Product · brand · e-commerce',
       title: 'Sensor Tattoo Fix',
-      short: 'Patented product, brand and sales channels — own store and marketplaces.',
+      short: 'Brand and sales channels — own store and marketplaces.',
       body: [
-        'Physical product case with full operation: naming, identity, domain, multilingual site and own store.',
+        '3N20 Soluções Tecnológicas develops the lens technology used in Sensor TattooFix. Sensor TattooFix is a product with its own brand and store: that technology applied to smartwatches on tattooed skin.',
         'Checkout with PIX, card and international payments; shipping with Correios/Jadlog and label generation; presence on Mercado Livre, Shopee and Amazon.',
         'This is the kind of delivery 3n20 builds when the scope is end-to-end e-commerce — not an institutional site with a buy button.'
       ],
-      tags: ['Own store', 'Patent', 'ML · Shopee · Amazon', 'Multilingual'],
+      tags: ['Own store', 'ML · Shopee · Amazon', 'Multilingual'],
       url: 'https://www.sensortattoofix.com.br',
       cta: 'View live store'
     }
